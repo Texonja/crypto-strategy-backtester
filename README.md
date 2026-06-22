@@ -28,7 +28,7 @@ It is designed as a local research and portfolio-analysis tool. Historical marke
 
 ## Project Files
 
-- `portfolio_backtester.py` - main backtesting engine
+- `backtester.py` - main backtesting engine
 - `config.example.json` - safe example configuration
 - `requirements.txt` - Python dependencies
 - `.gitignore` - ignored local/private files
@@ -48,7 +48,7 @@ Add your own historical CSV files locally and update the `assets` section in `co
 
 Run the backtester:
 
-`python portfolio_backtester.py`
+`python backtester.py`
 
 ## CSV Format
 
