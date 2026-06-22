@@ -1,0 +1,22 @@
+# Private local configuration
+config.json
+
+# Generated output
+rezultati_PORTFOLIO.txt
+*.log
+
+# Optional local data files
+BTC2025.csv
+fng_history.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
