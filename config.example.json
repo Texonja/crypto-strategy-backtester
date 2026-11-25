@@ -188,7 +188,15 @@
         "hedge": true,
         "leverage": 1,
         "side": "LONG",
-        "type": "CROSS"
+        "type": "CROSS",
+        "maintenanceMarginRate": 0.0
+    },
+    "funding": {
+        "enabled": true,
+        "defaultAnnualPct": 3.0,
+        "annualPctBySymbol": {
+            "BTCUSDT": 3.0
+        }
     },
     "extra": {
         "actionDelay": 0.1,
@@ -197,9 +205,5 @@
         "telegramChat": "",
         "fng_enabled": false,
         "fng_buy_max": 90
-    },
-    "force_close": {
-        "enabled": false,
-        "days": 120
     }
 }

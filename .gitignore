@@ -6,7 +6,8 @@ rezultati_PORTFOLIO.txt
 *.log
 
 # Optional local data files
-BTC2025.csv
+*.csv
+!/BTCUSDT_2025_Q1_sample.csv
 fng_history.json
 
 # Python
