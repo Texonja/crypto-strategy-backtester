@@ -27,7 +27,6 @@ It is designed as a local research and portfolio-analysis tool. The repository i
 - Configurable force-close time limit
 - Simulated taker fees and annualized funding
 - Optional fixed monthly withdrawals
-- Optional Fear & Greed filter support
 - Console output and text log generation
 
 ## Project Files
@@ -67,7 +66,7 @@ Cross margin uses portfolio equity, including unrealized PnL, and an optional `p
 
 ## Force Close
 
-The time limit is set by `FORCE_CLOSE_DAYS` near the top of `backtester.py`. The default is **18,500 days**. Set it to `None` to disable the timer. If you are upgrading an older configuration, move your time limit from the former `force_close` block to this constant.
+Time-based force-close is effectively disabled by default (`FORCE_CLOSE_DAYS = 18500`, about 50 years). To enable it, set `FORCE_CLOSE_DAYS` near the top of `backtester.py` to the number of days you want. Set it to `None` to disable the timer completely. If you are upgrading an older configuration, move your time limit from the former `force_close` block to this constant.
 
 ## Security Notes
 
