@@ -87,3 +87,6 @@ This backtester does not require exchange API keys for normal local use.
 This project is for educational and portfolio purposes.
 
 It is not financial advice. Backtest results are hypothetical and depend on data quality, assumptions, fees, slippage, and execution modeling.
+
+## License
+MIT, see [LICENSE](LICENSE).
